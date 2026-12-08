@@ -6,7 +6,7 @@ import fastlauncher.client.config.FogMath;
 import fastlauncher.client.util.Colors;
 import net.minecraft.client.render.BackgroundRenderer;
 import net.minecraft.client.render.Camera;
-import net.minecraft.client.render.CameraSubmersionType;
+import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.render.Fog;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.LivingEntity;
