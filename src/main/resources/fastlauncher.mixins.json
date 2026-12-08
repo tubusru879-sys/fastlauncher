@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fastlauncher.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ClientWorldMixin", "BackgroundRendererMixin", "DimensionEffectsMixin", "ParticleManagerMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
